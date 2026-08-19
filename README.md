@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-QQUE000711MDFVNRA6
+QQUE000711MDFVNRA6
